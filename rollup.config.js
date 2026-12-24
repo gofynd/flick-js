@@ -20,7 +20,7 @@ module.exports = {
         preferBuiltins: false,  // Prevent Rollup from prioritizing Node.js built-ins for the browser
       }),  
       commonjs({
-        include: ['node_modules/**','node_modules/@gofynd/fp-signature/**'], 
+        include: ['node_modules/**'],
         sourceMap: true,
        
       }),
